@@ -10,7 +10,7 @@
 
 1. 首页只加载 UI 代码；Live2D 模型不在首页下载。
 2. 数字人页默认只加载当前 Hiyori；Kei 选中时才下载；Nova 不包含。
-3. Service Worker 首屏壳只预缓存 33 个 UI/代码文件（351,429 字节）；Live2D、ASR、NeuTTS
+3. Service Worker 首屏壳只预缓存 33 个 UI/代码文件（351,527 字节）；Live2D、ASR、NeuTTS
    全部按首次使用缓存，不把 185 MB 资源放在首次页面加载。
 4. 语音资源采用分片 SHA-256 校验 + Cache API，同一浏览器二次使用直接命中。
 5. 静态站不发布 Breeze 2、Whisper/强识别、DSH、本地模型缓存、用户克隆音色或历史。
@@ -24,9 +24,9 @@
 | Live2D | 35.92 | 9.91 | 全量含 Nova（上游缺贴图）与额外声音；静态仅 Hiyori + Kei 及 vendor |
 | 许可/通知 | 0.49 | 0.48 | 静态去掉 Breeze/强识别研究声明，保留实际随包模型与运行时声明 |
 | 原创代码（HTML/JS/CSS/JSON/SVG） | 0.35 | 约 0.35 | 两页共享会话/历史/音频/OpenAI 模块 |
-| 合计 | **489.60** | **185.13** | 静态减少约 62.2% 磁盘字节 |
+| 合计 | **489.59** | **185.14** | 静态减少约 62.2% 磁盘字节 |
 
-`docs/evidence/resource-audit.json` 保存原始逐组统计。静态首屏壳：33 个文件，总计 351,429 bytes。
+`docs/evidence/resource-audit.json` 保存原始逐组统计。静态首屏壳：33 个文件，总计 351,527 bytes。
 
 ## 本机 Chrome 实测
 

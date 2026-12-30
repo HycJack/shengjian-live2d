@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:30:13.275Z",
+  "generatedAt": "2026-12-30T15:04:49.464Z",
   "full": {
     "models": {
       "bytes": 417594304,
@@ -14,8 +14,8 @@
       "count": 40
     },
     "licenses": {
-      "bytes": 489020,
-      "count": 25
+      "bytes": 486757,
+      "count": 24
     },
     "code": {
       "bytes": 345464,
@@ -36,16 +36,16 @@
       "count": 34
     },
     "licenses": {
-      "bytes": 479629,
+      "bytes": 479171,
       "count": 22
     },
     "allRuntime": {
-      "bytes": 185134455,
+      "bytes": 185136557,
       "count": 111
     }
   },
   "shell": {
     "files": 33,
-    "bytes": 351429
+    "bytes": 351527
   }
 }

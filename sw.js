@@ -1,5 +1,5 @@
 const BASE = "/shengjian-live2d/"
-const VERSION = "944b9dc5d335"
+const VERSION = "6e1ab8b2e0a9"
 const CACHE = 'shengjian-static-' + VERSION
 const SHELL = ["","avatar/",".nojekyll","app.js","asr-format.js","asr.js","assets.js","audio.js","avatar/index.html","avatar-stage.js","avatar.css","avatar.js","build-env.js","capture.js","chat.js","dialogue.js","history.js","index.html","language.js","live2d-stage.js","manifest.json","mark.svg","openai-ui.js","openai.js","room.css","session.js","speech.js","studio.js","sw-client.js","tts.js","tutor.js","visual.js","voices.js"]
 const SHELL_SET = new Set(SHELL)

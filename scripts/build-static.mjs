@@ -50,6 +50,14 @@ function rewriteHtml(html) {
   output = output.replace(/\s*<option value="nova"[^>]*>[\s\S]*?<\/option>/g, '')
   output = output.replace(/<p class="local-note">[\s\S]*?<\/p>/,
     '<p class="local-note">公开轻量版：中英流式识别与 NeuTTS Mini 1 均在浏览器内按需加载 WASM；模型由当前静态站提供，不上传录音、不调用云端语音。本机完整版另可选更强的本机识别、Breeze 与本机 Agent。</p>')
+  output = output.replace(
+    '资源已随应用放在本机，首次使用时按需读入浏览器。预缓存后无需外网；文字生成仍需要本机 Ollama 运行。',
+    '资源随静态站按需下载并在浏览器内使用；预缓存后可离线。文字生成需配置浏览器可直连的 OpenAI 兼容接口，或可访问的本机 Ollama。'
+  )
+  output = output.replace(
+    '识别、合成与对话都在这台 Mac 本地完成，不上传音频。',
+    '识别与合成在浏览器内完成，不上传录音；对话文字会发送到你明确选择的 OpenAI 兼容接口或本机 Ollama。'
+  )
   output = output.replace(/Live2D Cubism 4 · 实际播放音频驱动口型 · 本地 NeuTTS \/ Breeze 可选/,
     'Live2D Cubism 4 · 实际播放音频驱动口型 · 浏览器内 NeuTTS Mini 1')
   output = output.replace('Zipformer · 中英双语识别（大模型）', 'Zipformer · 中英双语流式（轻量 WASM）')
