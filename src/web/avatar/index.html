@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <script>globalThis.__SHENGJIAN_STATIC__=true</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a1822">
+  <title>声间 · Live2D 英语口语数字人</title>
+  <link rel="icon" href="/shengjian-live2d/mark.svg">
+  <link rel="stylesheet" href="/shengjian-live2d/avatar.css">
+  <script src="/shengjian-live2d/live2d/vendor/live2dcubismcore.min.js"></script>
+  <script src="/shengjian-live2d/live2d/vendor/live2d.min.js"></script>
+  <script src="/shengjian-live2d/live2d/vendor/pixi.min.js"></script>
+  <script src="/shengjian-live2d/live2d/vendor/cubism4.min.js"></script>
+  <script type="module" src="/shengjian-live2d/avatar.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/shengjian-live2d/" aria-label="回到声间文字聊天">
+      <img src="/shengjian-live2d/mark.svg" alt="" width="34" height="34">
+      <span class="brand-name">声间</span><span class="brand-sub">Live2D 口语外教</span>
+    </a>
+    <nav>
+      <a class="nav-link" href="/shengjian-live2d/"><span data-icon="arrowLeft"></span>文字聊天</a>
+      <button class="nav-link" id="historyOpen"><span data-icon="history"></span>对话回看<em id="historyCount">0</em></button>
+    </nav>
+  </header>
+
+  <main class="avatar-layout">
+    <section class="stage-card" id="stage" data-phase="idle" aria-label="数字人互动舞台">
+      <canvas id="avatarCanvas" tabindex="0" aria-label="Live2D 数字人；拖动可移动角色，方向键微调，双击或按 Home 复位"></canvas>
+      <div class="stage-layer top-layer">
+        <div class="state-pill"><i class="state-dot"></i><span id="phaseLabel">安静待机</span></div>
+        <div class="stage-actions">
+          <button class="glass-button toggle" id="duplexToggle" aria-pressed="true" title="默认开启：说话、思考、播放时都可开口打断"><span data-icon="waves"></span><span>开口打断</span></button>
+          <button class="glass-button icon-only" id="muteButton" aria-pressed="false" aria-label="静音朗读" title="静音朗读"><span data-icon="sound"></span></button>
+        </div>
+      </div>
+      <div class="stage-layer subtitle-layer" aria-live="polite">
+        <div class="subtitle-mark" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div>
+          <p id="subtitle">点一下「开始连续对话」，或者直接输入文字。</p>
+          <small id="subtitleMeta">Live2D Cubism 4 · 实际播放音频驱动口型 · 浏览器内 NeuTTS Mini 1</small>
+        </div>
+      </div>
+      <div class="stage-layer bottom-layer">
+        <div class="stage-selects">
+          <label class="glass-select"><span>角色</span>
+            <select id="modelPick" aria-label="选择 Live2D 角色">
+              <option value="hiyori">日和 · Hiyori</option>
+              <option value="kei">Kei · 口型近景</option>
+            </select>
+          </label>
+          <label class="glass-select"><span>场景</span>
+            <select id="scenePick" aria-label="选择场景背景">
+              <option value="moon">月汐</option>
+              <option value="dawn">桃岚</option>
+              <option value="ink">竹墨</option>
+              <option value="ember">暮金</option>
+            </select>
+          </label>
+        </div>
+        <button class="glass-button icon-only" id="resetPosition" title="角色复位" aria-label="复位角色"><span data-icon="reset"></span></button>
+      </div>
+      <div class="drag-hint">拖动角色 · 双击复位 · 视线跟随指针</div>
+    </section>
+
+    <aside class="chat-panel" aria-label="对话与设置">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">本地 AI 外教 · 英语口语陪练</p>
+          <h1>开口说，才学得会。</h1>
+        </div>
+        <span class="backend-chip" id="backendChip"><i></i><span>本机 Ollama</span></span>
+      </div>
+
+      <div class="log-wrap">
+        <div id="log" role="log" aria-label="本次对话" tabindex="0">
+          <div id="emptyState">
+            <div class="empty-orbit" aria-hidden="true"><span></span></div>
+            <h2>外教在等你说</h2>
+            <p>点「开始连续对话」后再申请麦克风。中英文夹杂可以直接说；识别、合成与对话都在这台 Mac 本地完成，不上传音频。</p>
+            <div class="suggestions">
+              <button data-ask>Let's practice ordering coffee.</button>
+              <button data-ask>帮我改得更自然：I very like travel.</button>
+              <button data-ask>Ask me about my weekend.</button>
+            </div>
+          </div>
+          <div id="messages"></div>
+        </div>
+      </div>
+
+      <div id="notice" role="alert" hidden><span></span><button id="retryButton">重试</button><button id="ttsFallback" hidden>切回 NeuTTS</button><button id="dismissNotice" aria-label="关闭提示"><span data-icon="x"></span></button></div>
+
+      <form id="composer">
+        <textarea id="prompt" rows="1" maxlength="800" placeholder="写点什么，或者直接说话…" aria-label="输入消息"></textarea>
+        <button id="send" type="submit" aria-label="发送" disabled><span data-icon="up"></span></button>
+      </form>
+
+      <div class="primary-row">
+        <button id="start" class="primary"><span data-icon="mic"></span><span>开始连续对话</span></button>
+        <button id="interrupt" class="interrupt" hidden><span data-icon="pause"></span><span>打断</span></button>
+      </div>
+      <div class="mic-row">
+        <span class="mic-state" id="micState" data-state="off"><i></i>麦克风未开启</span>
+        <small id="duplexNote">默认持续监听；点一下开始后才申请麦克风</small>
+      </div>
+      <div id="speechPolicy" class="speech-policy" data-mode="normal" data-action="none" hidden>
+        <span id="speechPolicyText"></span>
+        <button id="speechRestore">恢复朗读</button>
+      </div>
+
+      <div class="practice-head">
+        <strong>口语练习</strong>
+        <small>不评分 · 给建议 · 可跟读</small>
+      </div>
+      <div class="practice-grid">
+        <label>练习场景
+          <select id="coachScene">
+            <option value="daily">日常闲聊</option>
+            <option value="travel">旅行出行</option>
+            <option value="cafe">咖啡店点单</option>
+            <option value="restaurant">餐厅点餐</option>
+            <option value="interview">面试与自我介绍</option>
+            <option value="school">校园与学习</option>
+            <option value="free">自由话题</option>
+          </select>
+        </label>
+        <label>目前水平
+          <select id="coachLevel">
+            <option value="A1">A1 入门</option>
+            <option value="A2" selected>A2 初级</option>
+            <option value="B1">B1 中级</option>
+            <option value="B2">B2 进阶</option>
+          </select>
+        </label>
+        <label>回复语言
+          <select id="replyMode">
+            <option value="auto">自动（按句中/英）</option>
+            <option value="en">English</option>
+            <option value="zh">中文 + 英文句</option>
+          </select>
+        </label>
+      </div>
+      <label class="goal-input">本轮目标
+        <input id="coachGoal" maxlength="120" placeholder="例如：咖啡店点单、练习机场问路（可留空）">
+      </label>
+
+      <div class="settings-grid">
+        <label>对话后端
+          <select id="backendSelect">
+            <option value="ollama">Ollama 直连</option>
+            
+            <option value="openai">OpenAI 兼容</option>
+          </select>
+        </label>
+        <label>对话模型
+          <select id="modelSelect"></select>
+        </label>
+        
+        <label>中文教练音色
+          <select id="voiceSelect"></select>
+        </label>
+        <label>英语教练音色
+          <select id="enVoiceSelect"></select>
+        </label>
+        <label>朗读引擎
+          <select id="ttsBackend">
+            <option value="neu">NeuTTS · 浏览器内</option>
+            
+          </select>
+        </label>
+        <select id="breezeEnVoice" hidden></select>
+        <select id="breezeZhVoice" hidden></select>
+        <label>识别模式
+          <select id="asrModel"><option value="small">中英流式轻量 · 浏览器内 WASM</option></select>
+        </label>
+        <label>表现力
+          <span class="range-wrap"><input type="range" id="temperature" min="0.1" max="0.7" step="0.05" value="0.3"><output id="temperatureValue">0.30</output></span>
+        </label>
+      </div>
+      <section id="openaiPanel" class="openai-panel" hidden>
+        <h3>OpenAI 兼容接口</h3>
+        <p>文字会发送到你填写的 Base URL，须允许浏览器 CORS。音频仍只在浏览器内识别与合成；不会经声间服务器代理，也不会静默切换后端。</p>
+        <label>Base URL<input id="openaiBase" maxlength="400" placeholder="https://api.example.com/v1" autocomplete="off" spellcheck="false"></label>
+        <label>API Key（可留空）<input id="openaiKey" type="password" maxlength="1024" placeholder="默认只存当前页面内存" autocomplete="off"></label>
+        <label class="check"><input id="openaiSaveKey" type="checkbox"><span>在当前浏览器保存 API Key（localStorage）</span></label>
+        <div class="openai-actions"><button class="text" id="openaiClearKey">清除已保存的 Key</button><button class="text" id="openaiFetch">从 /models 拉取模型</button></div>
+        <label>模型名<input id="openaiModel" maxlength="200" placeholder="手填模型名，或从 /models 选择" autocomplete="off" spellcheck="false"></label>
+        <select id="openaiModels" aria-label="从接口拉取的模型" hidden></select>
+        <small id="openaiStatus" role="status"></small>
+        <small>Key 不进入 URL、日志或仓库。HTTPS 接口需自行配置 CORS；本机 localhost / 127.0.0.1 可用 HTTP。</small>
+      </section>
+      <div class="barge-setting">
+        <label>防误触灵敏度
+          <select id="bargeSensitivity">
+            <option value="stable">更稳 · 默认（儿童房 / 扬声器）</option>
+            <option value="balanced">均衡</option>
+            <option value="sensitive">更灵敏 · 轻声环境</option>
+          </select>
+        </label>
+        <label class="barge-confirm"><input id="bargeConfirm" type="checkbox" checked><span>本机词句复核<small>持续声音先进入轻量复核；明确出现词句才停音，不改变灵敏度数值。</small></span></label>
+      </div>
+      <div class="history-setting">
+        <label class="switch-line">
+          <span><strong>保存练习文字历史</strong><small>默认关闭。开启后只在本浏览器保存完整问答终稿（含英语练习文字）与时间、后端等必要元数据，不存音频、发音、思考或工具记录；关闭后保留已有记录且不再写入。</small></span>
+          <input id="historyToggle" type="checkbox">
+          <i aria-hidden="true"></i>
+        </label>
+      </div>
+      <p class="local-note">公开轻量版：中英流式识别与 NeuTTS Mini 1 均在浏览器内按需加载 WASM；模型由当前静态站提供，不上传录音、不调用云端语音。本机完整版另可选更强的本机识别、Breeze 与本机 Agent。</p>
+    </aside>
+  </main>
+
+  <dialog id="historyDialog" class="history-dialog" aria-label="文字历史">
+    <div class="dialog-head">
+      <div><p class="eyebrow">仅此浏览器</p><h2>文字对话回看</h2></div>
+      <button class="icon-close" id="historyClose" aria-label="关闭"><span data-icon="x"></span></button>
+    </div>
+    <p class="history-help" id="historyHelp">历史默认关闭。开启后，新完成的问答会保存在这里；刷新后可以继续多轮。</p>
+    <div class="history-layout">
+      <div class="history-list" id="historyList"></div>
+      <div class="history-preview" id="historyPreview">
+        <p>选择一段对话来回看。</p>
+      </div>
+    </div>
+    <div class="dialog-foot">
+      <button class="text-danger" id="clearHistory"><span data-icon="trash"></span>清空全部历史</button>
+      <button class="solid" id="newConversation"><span data-icon="plus"></span>新建对话</button>
+    </div>
+  </dialog>
+
+  <dialog id="confirmDialog" class="confirm-dialog">
+    <h2 id="confirmTitle"></h2>
+    <p id="confirmText"></p>
+    <form method="dialog">
+      <button value="no" class="plain">取消</button>
+      <button value="yes" class="solid danger-solid">确认</button>
+    </form>
+  </dialog>
+</body>
+</html>

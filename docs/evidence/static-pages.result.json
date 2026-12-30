@@ -1,0 +1,651 @@
+{
+  "pages": {
+    "home": {
+      "isolated": true,
+      "title": "声间 · 本地语音对话",
+      "reloadFlag": null,
+      "backend": "openai",
+      "backendOptions": [
+        "ollama",
+        "openai"
+      ],
+      "avatarLink": "/shengjian-live2d/avatar/"
+    },
+    "openaiUi": {
+      "model": "mock-gpt",
+      "listed": [
+        "mock-gpt",
+        "mock-tutor"
+      ],
+      "status": "已从 /models 拉取 2 个模型，可在上方输入框选择或手填。",
+      "keyInStored": false,
+      "keyStorageWhileMemory": "{\"baseUrl\":\"http://127.0.0.1:4198/v1\",\"model\":\"\",\"saveKey\":false}"
+    },
+    "homeAnswer": "Nice try! A more natural way is: I would like a coffee, please. Now you try it",
+    "homeNoThinking": true,
+    "avatar": {
+      "isolated": true,
+      "backend": "openai",
+      "backendOptions": [
+        "ollama",
+        "openai"
+      ],
+      "ttsOptions": [
+        "neu"
+      ],
+      "asrOptions": [
+        "small"
+      ],
+      "modelOptions": [
+        "hiyori",
+        "kei"
+      ],
+      "stage": {
+        "engine": "Live2D Cubism 4 · pixi-live2d-display（本地浏览器渲染）",
+        "isCubism": true,
+        "fallback": false,
+        "loaded": true,
+        "modelId": "hiyori",
+        "modelLabel": "日和 · Hiyori（半身）",
+        "modelUrl": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.model3.json",
+        "parameterCount": 70,
+        "phases": [
+          "idle",
+          "loading",
+          "listening",
+          "thinking",
+          "writing",
+          "speaking",
+          "resume",
+          "interrupted"
+        ],
+        "phase": "idle",
+        "scene": "moon",
+        "pointer": {
+          "x": 0.035,
+          "y": 0.093,
+          "active": false
+        },
+        "drag": {
+          "active": false,
+          "x": 0,
+          "y": 0
+        },
+        "mouth": {
+          "open": 0,
+          "form": 0,
+          "a": 0,
+          "i": 0,
+          "u": 0,
+          "e": 0,
+          "o": 0,
+          "energy": 0,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        },
+        "angles": {
+          "x": 0.99,
+          "y": -0.99,
+          "z": 0.17
+        },
+        "params": {
+          "ParamMouthOpenY": 0,
+          "ParamMouthForm": 0.049,
+          "ParamEyeLOpen": 1,
+          "ParamEyeROpen": 1,
+          "ParamEyeLSmile": 0.14,
+          "ParamEyeRSmile": 0.14,
+          "ParamBrowLY": 0,
+          "ParamBrowRY": 0,
+          "ParamBrowLForm": 0,
+          "ParamBrowRForm": 0,
+          "ParamCheek": 0.1,
+          "ParamEyeBallX": -0.4617,
+          "ParamEyeBallY": 0.981,
+          "ParamAngleX": -15.0398,
+          "ParamAngleY": 19.157,
+          "ParamAngleZ": 17.4783,
+          "ParamBodyAngleX": -2.823,
+          "ParamBodyAngleY": -2.4471,
+          "ParamBodyAngleZ": 0.0418
+        },
+        "error": null
+      }
+    },
+    "avatarAnswer": "Nice try! A more natural way is: I would like a coffee, please. Now you try it!",
+    "mouth": {
+      "maxOpen": 1,
+      "maxEnergy": 1,
+      "phases": [
+        "thinking",
+        "writing",
+        "speaking",
+        "idle"
+      ],
+      "samples": [
+        {
+          "t": 0,
+          "phase": "thinking",
+          "open": 0,
+          "energy": 0
+        },
+        {
+          "t": 500,
+          "phase": "writing",
+          "open": 0,
+          "energy": 0
+        },
+        {
+          "t": 1000,
+          "phase": "speaking",
+          "open": 0.8173,
+          "energy": 0.7858
+        },
+        {
+          "t": 1500,
+          "phase": "speaking",
+          "open": 0.9996,
+          "energy": 0.9991
+        },
+        {
+          "t": 2000,
+          "phase": "speaking",
+          "open": 0.3393,
+          "energy": 0.4723
+        },
+        {
+          "t": 2500,
+          "phase": "speaking",
+          "open": 1,
+          "energy": 0.9817
+        },
+        {
+          "t": 3000,
+          "phase": "speaking",
+          "open": 0.1956,
+          "energy": 0.2608
+        },
+        {
+          "t": 3500,
+          "phase": "speaking",
+          "open": 0.8757,
+          "energy": 0.8586
+        },
+        {
+          "t": 4000,
+          "phase": "speaking",
+          "open": 0.8053,
+          "energy": 0.7679
+        },
+        {
+          "t": 4500,
+          "phase": "speaking",
+          "open": 0,
+          "energy": 0.0056
+        },
+        {
+          "t": 5000,
+          "phase": "speaking",
+          "open": 0.9856,
+          "energy": 0.8928
+        },
+        {
+          "t": 5500,
+          "phase": "speaking",
+          "open": 0.9992,
+          "energy": 0.9985
+        },
+        {
+          "t": 6000,
+          "phase": "speaking",
+          "open": 0.999,
+          "energy": 0.9982
+        }
+      ]
+    },
+    "portrait": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "canvas": {
+        "x": 11,
+        "y": 59,
+        "width": 370,
+        "height": 506,
+        "top": 59,
+        "right": 381,
+        "bottom": 565,
+        "left": 11
+      }
+    },
+    "landscape": {
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "canvas": {
+        "x": 11,
+        "y": 47,
+        "width": 379,
+        "height": 334,
+        "top": 47,
+        "right": 390,
+        "bottom": 381,
+        "left": 11
+      }
+    },
+    "mockEvents": [
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": false
+      },
+      {
+        "method": "GET",
+        "path": "/v1/models",
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": false
+      },
+      {
+        "method": "GET",
+        "path": "/v1/models",
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": false
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": false
+      },
+      {
+        "method": "GET",
+        "path": "/v1/models",
+        "auth": true
+      },
+      {
+        "method": "GET",
+        "path": "/v1/models",
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": false,
+        "auth": true
+      },
+      {
+        "method": "POST",
+        "model": "mock-gpt",
+        "stream": true,
+        "auth": true
+      }
+    ],
+    "keyLeaked": false
+  },
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4198/v1/models",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:4198/v1/chat/completions",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:4198/v1/chat/completions",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.wasm",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-00.bin?v=4d31d4cc6f1c",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-01.bin?v=37fa684eabf7",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-02.bin?v=03b3c6929f06",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-03.bin?v=c3b260ed505b",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-04.bin?v=ff1779b27680",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-05.bin?v=7aeac5bf73c9",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/backbone-03385d49-06.bin?v=1dbc8a40999f",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/decoder-3d08dd4d-00.bin?v=9ccdcaccaefe",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/decoder-3d08dd4d-01.bin?v=afa85364d471",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/decoder-3d08dd4d-02.bin?v=0d5211f2df20",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/mei.mtv?v=e590e90b3300",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/wei.mtv?v=cc5b07399c4e",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/hao.mtv?v=e1fb0ef28716",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/amelia.mtv?v=70269ae84439",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/models/oscar.mtv?v=f6f6fb0b23b1",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.model3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.moc3",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.2048/texture_00.png",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.2048/texture_01.png",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m01.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m02.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m03.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m05.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m06.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m07.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m08.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m09.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m10.motion3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.pose3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.physics3.json",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:4198/v1/chat/completions",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:4198/v1/chat/completions",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.js",
+      "hasKeyInUrl": false
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4199/shengjian-live2d/lib/speaker.wasm",
+      "hasKeyInUrl": false
+    }
+  ]
+}

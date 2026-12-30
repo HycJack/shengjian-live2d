@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <script>globalThis.__SHENGJIAN_STATIC__=true</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f6">
+  <title>声间 · 本地语音对话</title>
+  <link rel="icon" href="/shengjian-live2d/mark.svg">
+  <link rel="stylesheet" href="/shengjian-live2d/room.css">
+  <script type="module" src="/shengjian-live2d/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="/shengjian-live2d/mark.svg" alt="" width="38" height="38">声间<span>本地语音对话</span></div>
+    <nav>
+      <a class="chip avatar-link" href="/shengjian-live2d/avatar/" title="打开 Live2D 数字人外教"><i data-icon="star"></i><span>Live2D 数字人</span></a>
+      <button id="connection" class="chip" aria-label="选择本地对话模型"><i class="dot"></i><span id="modelLabel">正在连接</span><i data-icon="down"></i></button>
+      <button class="icon" id="settings" aria-label="设置" title="设置"><i data-icon="settings"></i></button>
+    </nav>
+  </header>
+  <main>
+    <section id="stage" aria-label="语音对话" data-phase="idle">
+      <div class="hero">
+        <canvas id="orb" aria-hidden="true"></canvas>
+        <div id="status" role="status">
+          <h1 id="headline">想聊点什么？</h1>
+          <p id="subtitle">开始语音对话，或在右侧输入文字</p>
+        </div>
+        <div class="controls">
+          <button class="icon circle" id="mute" aria-pressed="false" aria-label="静音朗读" title="静音朗读"><i data-icon="sound"></i></button>
+          <button id="start" class="primary"><i data-icon="mic"></i><span>开始对话</span></button>
+          <button id="studio" class="icon circle" aria-label="音色工作室" title="音色工作室"><i data-icon="waves"></i></button>
+        </div>
+        <div class="secondary"><button id="action" class="text" hidden></button><button id="duplexButton" class="text" aria-pressed="true"><i data-icon="waves"></i><span>开口打断：开</span></button><button id="voiceBadge" class="text"><i data-icon="waves"></i><span>Mei · 中文女声</span><i data-icon="down"></i></button></div>
+        <div id="speechPolicy" class="speech-policy" data-mode="normal" data-action="none" hidden><span id="speechPolicyText"></span><button id="speechRestore" class="text" hidden>恢复朗读</button></div>
+        <span id="micBadge" class="mic-badge" data-state="off"><i></i>麦克风未开启</span>
+      </div>
+      <p class="privacy"><i data-icon="lock"></i>音频只在浏览器内处理；文字只发给你选择的后端，不会静默切换</p>
+    </section>
+    <section class="thread" aria-label="对话记录">
+      <div class="threadbar"><h2><i data-icon="messages"></i>对话记录<span id="historyMode">仅本页</span></h2><div class="thread-actions"><button class="text" id="historyBtn"><i data-icon="history"></i>回看<em id="historyCount">0</em></button><button class="text" id="clear"><i data-icon="new"></i>新对话</button></div></div>
+      <div id="log" role="log" aria-label="本次会话内容" tabindex="0">
+        <div id="empty">
+          <div class="art"><svg width="102" height="86" viewBox="0 0 102 86" fill="none" aria-hidden="true"><g transform="rotate(9 66 47)"><path d="M60 28h14a20 20 0 0 1 14 34l2 11-13-6H60a20 20 0 1 1 0-39" fill="#f4f2ee" stroke="#e5e2da" stroke-width="1.5"/></g><g transform="rotate(-9 39 36)"><path d="M31 12h17a23 23 0 0 1 0 46H33l-15 7 2-10a23 23 0 0 1 11-43Z" fill="#fff4ea" stroke="#edb498" stroke-width="1.6"/><path d="M26 32v6m7-11v15m7-20v25m7-19v14m7-10v5" stroke="#ec7444" stroke-linecap="round" stroke-width="3"/></g><path d="M79 3c1 8 3 10 10 11-7 1-9 3-10 11-1-8-3-10-10-11 7-1 9-3 10-11Z" fill="#f69a66"/></svg></div>
+          <h3>还没有对话</h3><p>对话开始后，实时字幕会显示在这里</p>
+          <div class="suggestions">
+            <small>试试这样问</small>
+            <button data-ask><i data-icon="sun"></i>为什么落日是橙色的？<i data-icon="arrow"></i></button>
+            <button data-ask><i data-icon="coffee"></i>推荐一份简单的早餐<i data-icon="arrow"></i></button>
+            <button data-ask><i data-icon="star"></i>讲一个关于月亮的故事<i data-icon="arrow"></i></button>
+          </div>
+        </div>
+        <div id="messages"></div>
+      </div>
+      <div id="notice" role="alert" hidden><span></span><button id="retry" class="text">重试</button><button id="dismiss" class="icon" aria-label="关闭提示"><i data-icon="x"></i></button></div>
+      <form id="composer"><textarea id="prompt" maxlength="800" rows="1" placeholder="输入消息…" aria-label="输入消息"></textarea><button id="send" class="icon" aria-label="发送" disabled><i data-icon="up"></i></button></form>
+    </section>
+  </main>
+  <dialog id="panel" aria-label="设置与音色工作室">
+    <div class="tabbar"><button id="voiceTab" aria-pressed="true">音色工作室</button><button id="localTab" aria-pressed="false">本机设置</button><button class="icon" id="exit" aria-label="关闭设置"><i data-icon="x"></i></button></div>
+    <div id="voicePane" class="pane">
+      <label>对话音色<select id="voice"></select></label>
+      <div class="line"><small>NeuTTS Mini 1 · 浏览器内合成</small><button id="removeVoice" class="text danger" hidden>删除此音色</button></div>
+      <div class="line"><label for="temp">表现力 · Temperature</label><output for="temp" id="temperature">0.30</output></div>
+      <input type="range" id="temp" min="0.1" max="0.7" step="0.05" value="0.3">
+      <small>数值越高，语调变化越大，也越容易出现误读。</small>
+      <h3>分段试读</h3>
+      <div id="segments"></div>
+      <div class="line"><button class="text" id="addPart"><i data-icon="plus"></i>添加一段</button><button id="preview" class="solid">开始试听</button></div>
+      <small>每段可切换音色与语言。中文音色跨语言朗读英文时，口音和清晰度可能有变化。</small>
+      <details id="create" hidden>
+        <summary>创建我的音色</summary>
+        <p>在安静环境中自然读完下方原文，录制 5–8 秒。请回听并逐字核对，避免开头和结尾被截断。</p>
+        <label class="check"><input id="rights" type="checkbox">我确认录制自己的声音，或已获得说话者明确授权。</label>
+        <label>朗读原文<textarea rows="2" id="transcript" maxlength="90">清晨的阳光落在窗台上，我打开窗户，听见了远处传来的鸟鸣声。</textarea></label>
+        <div class="line"><button id="record" class="solid" disabled>开始录音</button><output id="duration">0.0 / 8 秒</output><button id="review" class="text" disabled>回听</button></div>
+        <label>音色名称<input id="nickname" maxlength="18" placeholder="例如：我的声音"></label>
+        <label class="check"><input id="verified" type="checkbox" disabled>已核对录音与原文一致</label>
+        <button class="solid" id="save" disabled>编码并保存到此浏览器</button>
+        <p>原始录音只暂存于内存。音色特征与核对原文仅保存在此浏览器，删除后无法恢复。请勿冒充他人。</p>
+      </details>
+    </div>
+    <div id="localPane" class="pane" hidden>
+      <label>对话后端<select id="backend"><option value="ollama">Ollama 直连</option><option value="openai">OpenAI 兼容</option></select></label>
+      <section id="openaiPanel" class="openai-panel" hidden>
+        <h3>OpenAI 兼容接口</h3>
+        <p>由当前浏览器直接请求你填写的接口；文字会发送到该 Base URL。API Key 默认只放在当前页面内存，勾选后才写入此浏览器。</p>
+        <label>Base URL<input id="openaiBase" maxlength="400" placeholder="https://api.example.com/v1" autocomplete="off" spellcheck="false"></label>
+        <label>API Key（可留空）<input id="openaiKey" type="password" maxlength="1024" placeholder="仅按你的选择保存" autocomplete="off"></label>
+        <label class="check"><input id="openaiSaveKey" type="checkbox"><span>在当前浏览器保存 API Key（localStorage，仅此设备）</span></label>
+        <div class="openai-actions"><button class="text" id="openaiClearKey" type="button">清除已保存的 Key</button><button class="text" id="openaiFetch" type="button">从 /models 拉取模型</button></div>
+        <label>模型名<input id="openaiModel" maxlength="200" placeholder="手填模型名，或从 /models 选择" autocomplete="off" spellcheck="false"></label>
+        <select id="openaiModels" aria-label="从接口拉取的模型" hidden></select>
+        <small id="openaiStatus" role="status"></small>
+        <small>静态站点只能直连允许浏览器 CORS 的接口，Key 不会写入 URL。推荐 HTTPS；localhost / 127.0.0.1 可用 HTTP。不会经声间服务器代理。</small>
+      </section>
+      
+      
+      <label>本地 Ollama 模型<select id="models"></select></label>
+      <div class="line"><small id="linkState"></small><button class="text" id="reconnect"><i data-icon="refresh"></i>重新连接</button></div>
+      <p>Ollama 直连与 OpenAI 兼容是两条独立路径，不会静默降级。每次发送当前文字与最近四轮完整问答；静态页直连接口时需由服务端允许跨域 CORS。</p>
+      <h3>本机文字历史</h3>
+      <label class="check history-check"><input id="historyToggle" type="checkbox"><span><strong>保存文字历史</strong><small>默认关闭。开启后仅在此浏览器保存完整问答终稿、时间和后端等必要元数据，不存音频、思考或工具记录。关闭后已有记录保留且不再写入，可在「回看」中管理。</small></span></label>
+      <h3>离线语音资源</h3>
+      <p>资源已随应用放在本机，首次使用时按需读入浏览器。预缓存后无需外网；文字生成仍需要本机 Ollama 运行。</p>
+      <div class="line">Zipformer · 中英双语流式（轻量 WASM）<button class="text" data-pack="asr">缓存识别</button></div>
+      <div class="line">NeuTTS Mini 1 · 中英合成（含 Amelia / Oscar）<button class="text" data-pack="tts">缓存合成</button></div>
+      
+      <div class="line"><small id="capacity"></small><button class="text danger" id="purge">清理语音缓存</button></div>
+      <small>清理不影响已保存音色和项目内的模型文件。浏览器可在空间紧张时回收站点数据。</small>
+      <h3>引擎与许可</h3>
+      <p>sherpa-onnx / Zipformer 中英双语 · Apache 2.0<br>NeuTTS Mini 1 · NeuTTS Open License 1.1，商业使用受限。中文音色来自 FLEURS（CC BY 4.0），Amelia / Oscar 来自 Mozilla Common Voice（CC0 1.0）。</p>
+      <a href="/shengjian-live2d/licenses/NeuTTS.txt" target="_blank" rel="noopener">模型许可</a>　<a href="/shengjian-live2d/licenses/VOICES.md" target="_blank" rel="noopener">音色归属</a>
+    </div>
+    <output id="feedback" role="status"></output>
+  </dialog>
+  <dialog id="historyDialog" class="history-dialog" aria-label="文字历史">
+    <div class="history-head"><div><small>仅此浏览器</small><h2>文字对话回看</h2></div><button class="icon" id="historyClose" aria-label="关闭历史"><i data-icon="x"></i></button></div>
+    <p id="historyHelp"></p>
+    <div class="history-layout">
+      <div id="historyList" class="history-list"></div>
+      <div id="historyPreview" class="history-preview"><p class="muted">选择一段对话来回看。</p></div>
+    </div>
+    <div class="history-foot"><button class="text danger" id="historyClear"><i data-icon="trash"></i>清空全部历史</button><button class="solid" id="historyNew"><i data-icon="plus"></i>新建对话</button></div>
+  </dialog>
+  <dialog id="confirm"><h2 id="question"></h2><p id="explain"></p><form method="dialog" class="line"><button value="no" class="text">取消</button><button class="solid" value="yes">确认</button></form></dialog>
+</body>
+</html>

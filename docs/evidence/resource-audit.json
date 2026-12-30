@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-30T14:30:13.275Z",
+  "full": {
+    "models": {
+      "bytes": 417594304,
+      "count": 35
+    },
+    "lib": {
+      "bytes": 35249419,
+      "count": 5
+    },
+    "live2d": {
+      "bytes": 35918264,
+      "count": 40
+    },
+    "licenses": {
+      "bytes": 489020,
+      "count": 25
+    },
+    "code": {
+      "bytes": 345464,
+      "count": 30
+    }
+  },
+  "release": {
+    "models": {
+      "bytes": 139140111,
+      "count": 19
+    },
+    "lib": {
+      "bytes": 35249419,
+      "count": 5
+    },
+    "live2d": {
+      "bytes": 9913867,
+      "count": 34
+    },
+    "licenses": {
+      "bytes": 479629,
+      "count": 22
+    },
+    "allRuntime": {
+      "bytes": 185134455,
+      "count": 111
+    }
+  },
+  "shell": {
+    "files": 33,
+    "bytes": 351429
+  }
+}

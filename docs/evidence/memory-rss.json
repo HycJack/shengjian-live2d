@@ -1,0 +1,219 @@
+{
+  "profile": "/tmp/shengjian-rss-1798641228737",
+  "measuredAt": "2026-12-30T14:33:50.974Z",
+  "stages": {
+    "blank": {
+      "rss": {
+        "processes": 7,
+        "totalKb": 649152,
+        "rows": [
+          {
+            "pid": 90395,
+            "rssKb": 190608
+          },
+          {
+            "pid": 90399,
+            "rssKb": 105488
+          },
+          {
+            "pid": 90400,
+            "rssKb": 52768
+          },
+          {
+            "pid": 90406,
+            "rssKb": 37792
+          },
+          {
+            "pid": 90408,
+            "rssKb": 114240
+          },
+          {
+            "pid": 90412,
+            "rssKb": 62384
+          },
+          {
+            "pid": 90413,
+            "rssKb": 85872
+          }
+        ]
+      },
+      "performance": {
+        "jsHeapUsed": 10000000
+      }
+    },
+    "live2d": {
+      "rss": {
+        "processes": 8,
+        "totalKb": 1120320,
+        "rows": [
+          {
+            "pid": 90395,
+            "rssKb": 215616
+          },
+          {
+            "pid": 90399,
+            "rssKb": 150768
+          },
+          {
+            "pid": 90400,
+            "rssKb": 60656
+          },
+          {
+            "pid": 90406,
+            "rssKb": 39008
+          },
+          {
+            "pid": 90408,
+            "rssKb": 114256
+          },
+          {
+            "pid": 90412,
+            "rssKb": 236864
+          },
+          {
+            "pid": 90413,
+            "rssKb": 241024
+          },
+          {
+            "pid": 90424,
+            "rssKb": 62128
+          }
+        ]
+      },
+      "performance": {
+        "jsHeapUsed": 25374703,
+        "model": "hiyori",
+        "mouth": {
+          "open": 0,
+          "form": 0,
+          "a": 0,
+          "i": 0,
+          "u": 0,
+          "e": 0,
+          "o": 0,
+          "energy": 0,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        }
+      }
+    },
+    "speaking": {
+      "rss": {
+        "processes": 9,
+        "totalKb": 2105328,
+        "rows": [
+          {
+            "pid": 90395,
+            "rssKb": 228400
+          },
+          {
+            "pid": 90399,
+            "rssKb": 151952
+          },
+          {
+            "pid": 90400,
+            "rssKb": 62048
+          },
+          {
+            "pid": 90406,
+            "rssKb": 39008
+          },
+          {
+            "pid": 90408,
+            "rssKb": 114256
+          },
+          {
+            "pid": 90412,
+            "rssKb": 962720
+          },
+          {
+            "pid": 90413,
+            "rssKb": 424688
+          },
+          {
+            "pid": 90424,
+            "rssKb": 62128
+          },
+          {
+            "pid": 90429,
+            "rssKb": 60128
+          }
+        ]
+      },
+      "performance": {
+        "jsHeapUsed": 29571283,
+        "phase": "speaking",
+        "mouth": {
+          "open": 0.9718,
+          "form": -0.227,
+          "a": 0.6252,
+          "i": 0.2283,
+          "u": 0.3676,
+          "e": 0.2504,
+          "o": 0.2573,
+          "energy": 0.962,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        }
+      },
+      "sendToSpeakingMs": 2307
+    },
+    "afterSpeech": {
+      "rss": {
+        "processes": 9,
+        "totalKb": 1998928,
+        "rows": [
+          {
+            "pid": 90395,
+            "rssKb": 230880
+          },
+          {
+            "pid": 90399,
+            "rssKb": 151856
+          },
+          {
+            "pid": 90400,
+            "rssKb": 62624
+          },
+          {
+            "pid": 90406,
+            "rssKb": 39648
+          },
+          {
+            "pid": 90408,
+            "rssKb": 114352
+          },
+          {
+            "pid": 90412,
+            "rssKb": 851808
+          },
+          {
+            "pid": 90413,
+            "rssKb": 424704
+          },
+          {
+            "pid": 90424,
+            "rssKb": 62288
+          },
+          {
+            "pid": 90429,
+            "rssKb": 60768
+          }
+        ]
+      },
+      "performance": {
+        "jsHeapUsed": 32199451,
+        "phase": "idle",
+        "mouth": {
+          "open": 0,
+          "form": 0,
+          "a": 0,
+          "i": 0,
+          "u": 0,
+          "e": 0,
+          "o": 0,
+          "energy": 0,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "bilingualEncoder": [
+    {
+      "url": "models/bilingual-encoder.onnx",
+      "size": 42980793,
+      "hash": "db6f51551762e40e549166fe041ea3e45464370b595e9ad23f06478ec3794fbb"
+    }
+  ],
+  "bilingualDecoder": [
+    {
+      "url": "models/bilingual-decoder.onnx",
+      "size": 13877276,
+      "hash": "89be509a83175261695bdef5fd1c7b9ab1129a663d1284e7ba9f8507b21e0906"
+    }
+  ],
+  "bilingualJoiner": [
+    {
+      "url": "models/bilingual-joiner.onnx",
+      "size": 3228485,
+      "hash": "bdda356d6f9b8c2d7cee9ee0e26075fa537490f7fd06520be408d287073667b9"
+    }
+  ],
+  "bilingualTokens": [
+    {
+      "url": "models/bilingual-tokens.txt",
+      "size": 56317,
+      "hash": "a8e0e4ec53810e433789b54a5c0134a7eaa2ffca595a6334d54c00da858841d3"
+    }
+  ],
+  "backbone": [
+    {
+      "url": "models/backbone-03385d49-00.bin",
+      "size": 8388608,
+      "hash": "4d31d4cc6f1ce3e08787989db858abab82144f0d856322433c32a21d35940922"
+    },
+    {
+      "url": "models/backbone-03385d49-01.bin",
+      "size": 8388608,
+      "hash": "37fa684eabf78d9e122cc7775ef8f8447cb166c379e3ebc269ce2c270dbd99ba"
+    },
+    {
+      "url": "models/backbone-03385d49-02.bin",
+      "size": 8388608,
+      "hash": "03b3c6929f0628ab6d641fe20eb8b7616ba2b8ace1a8d24dc7fb0f0f3275f749"
+    },
+    {
+      "url": "models/backbone-03385d49-03.bin",
+      "size": 8388608,
+      "hash": "c3b260ed505bccfaf748011a7a73c12a24a1f54c6f70ae85b12362b75ac82a12"
+    },
+    {
+      "url": "models/backbone-03385d49-04.bin",
+      "size": 8388608,
+      "hash": "ff1779b27680fc2b8fe7bca3cad6225ce63c8d8f9a97b83d7362dea2ae1e4d9c"
+    },
+    {
+      "url": "models/backbone-03385d49-05.bin",
+      "size": 8388608,
+      "hash": "7aeac5bf73c91a89cb122d20eb414f3dab3926c8dd8330fc58014774fb32bf83"
+    },
+    {
+      "url": "models/backbone-03385d49-06.bin",
+      "size": 3752192,
+      "hash": "1dbc8a40999f554b4c3d6cf15e87ff6735f953af232bdbe079c92fb53ef2d4b3"
+    }
+  ],
+  "decoder": [
+    {
+      "url": "models/decoder-3d08dd4d-00.bin",
+      "size": 8388608,
+      "hash": "9ccdcaccaefe706e6cd3b9d8bad0ffff6c7cbc8cc8b76ae8aa78906f3a91c87d"
+    },
+    {
+      "url": "models/decoder-3d08dd4d-01.bin",
+      "size": 8388608,
+      "hash": "afa85364d471de5bc32c50a2929bd994caddb20110498a08c1df7e0c145bddbf"
+    },
+    {
+      "url": "models/decoder-3d08dd4d-02.bin",
+      "size": 7675488,
+      "hash": "0d5211f2df20c070b7f2f775d1b7b89165d4e1fbc35b1a055f9f55b3f4a1ead7"
+    }
+  ],
+  "mei": [
+    {
+      "url": "models/mei.mtv",
+      "size": 92596,
+      "hash": "e590e90b3300548838bf66dbe6608e39f7bdaa089818bafce715e20631640819"
+    }
+  ],
+  "wei": [
+    {
+      "url": "models/wei.mtv",
+      "size": 88508,
+      "hash": "cc5b07399c4ed3b24f3c9be91e3d8d4f5c045bae2b9ea690cff7417f5181c1f8"
+    }
+  ],
+  "hao": [
+    {
+      "url": "models/hao.mtv",
+      "size": 98748,
+      "hash": "e1fb0ef28716c666ef4045e305dd881201281306b2199ef347f812a3a5d45b00"
+    }
+  ],
+  "amelia": [
+    {
+      "url": "models/amelia.mtv",
+      "size": 88376,
+      "hash": "70269ae8443989c559e65ff56c9d2e30bc9dd5f64bd411f4cc375f782011a48e"
+    }
+  ],
+  "oscar": [
+    {
+      "url": "models/oscar.mtv",
+      "size": 92468,
+      "hash": "f6f6fb0b23b112ea6f15754173840f7dfae21c7cbd416ca0c99349084175caf8"
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "fullHome": {
+    "elapsedMs": 1417,
+    "cdpEncodedBytes": 212547,
+    "cdpRequests": 21,
+    "topTransfers": [
+      {
+        "url": "http://127.0.0.1:4187/session.js",
+        "bytes": 32800
+      },
+      {
+        "url": "http://127.0.0.1:4187/audio.js",
+        "bytes": 26359
+      },
+      {
+        "url": "http://127.0.0.1:4187/app.js",
+        "bytes": 20766
+      },
+      {
+        "url": "http://127.0.0.1:4187/room.css",
+        "bytes": 20290
+      },
+      {
+        "url": "http://127.0.0.1:4187/studio.js",
+        "bytes": 15688
+      },
+      {
+        "url": "http://127.0.0.1:4187/chat.js",
+        "bytes": 15418
+      },
+      {
+        "url": "http://127.0.0.1:4187/openai.js",
+        "bytes": 14500
+      },
+      {
+        "url": "http://127.0.0.1:4187/",
+        "bytes": 13452
+      },
+      {
+        "url": "http://127.0.0.1:4187/speech.js",
+        "bytes": 12435
+      },
+      {
+        "url": "http://127.0.0.1:4187/history.js",
+        "bytes": 6769
+      },
+      {
+        "url": "http://127.0.0.1:4187/tutor.js",
+        "bytes": 5102
+      },
+      {
+        "url": "http://127.0.0.1:4187/visual.js",
+        "bytes": 5030
+      }
+    ],
+    "measured": {
+      "isolated": true,
+      "timeOrigin": 1798640808681,
+      "now": 1415,
+      "domContentLoaded": 107,
+      "load": 108,
+      "resourceEntries": 21,
+      "resourceTransfer": 186729,
+      "modelsLoaded": [],
+      "stage": null
+    },
+    "memory": {
+      "jsHeapUsed": 1498853,
+      "jsHeapTotal": 3825981,
+      "deviceMemory": 32,
+      "measured": {
+        "bytes": 2281133,
+        "breakdown": [
+          {
+            "bytes": 120136,
+            "urls": ""
+          },
+          {
+            "bytes": 344458,
+            "urls": "http://127.0.0.1:4187/"
+          },
+          {
+            "bytes": 816539,
+            "urls": ""
+          },
+          {
+            "bytes": 1000000,
+            "urls": "http://127.0.0.1:4187/"
+          }
+        ]
+      }
+    }
+  },
+  "fullAvatar": {
+    "elapsedMs": 1958,
+    "cdpEncodedBytes": 6144166,
+    "cdpRequests": 40,
+    "topTransfers": [
+      {
+        "url": "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.2048/texture_01.png",
+        "bytes": 2505200
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.2048/texture_00.png",
+        "bytes": 1815096
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/vendor/pixi.min.js",
+        "bytes": 456936
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.moc3",
+        "bytes": 444446
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/vendor/live2dcubismcore.min.js",
+        "bytes": 207295
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/vendor/cubism4.min.js",
+        "bytes": 150782
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/vendor/live2d.min.js",
+        "bytes": 129858
+      },
+      {
+        "url": "http://127.0.0.1:4187/avatar-stage.js",
+        "bytes": 39006
+      },
+      {
+        "url": "http://127.0.0.1:4187/avatar.js",
+        "bytes": 35440
+      },
+      {
+        "url": "http://127.0.0.1:4187/session.js",
+        "bytes": 32800
+      },
+      {
+        "url": "http://127.0.0.1:4187/avatar.css",
+        "bytes": 30249
+      },
+      {
+        "url": "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.physics3.json",
+        "bytes": 26963
+      }
+    ],
+    "measured": {
+      "isolated": true,
+      "timeOrigin": 1798640823309,
+      "now": 1958,
+      "domContentLoaded": 327,
+      "load": 331,
+      "resourceEntries": 40,
+      "resourceTransfer": 6107854,
+      "modelsLoaded": [
+        "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.model3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.moc3",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.2048/texture_00.png",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.2048/texture_01.png",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m01.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m02.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m03.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m05.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m06.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m07.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m08.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m09.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/motions/Hiyori_m10.motion3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.pose3.json",
+        "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.physics3.json"
+      ],
+      "stage": {
+        "engine": "Live2D Cubism 4 · pixi-live2d-display（本地浏览器渲染）",
+        "isCubism": true,
+        "fallback": false,
+        "loaded": true,
+        "modelId": "hiyori",
+        "modelLabel": "日和 · Hiyori（半身）",
+        "modelUrl": "http://127.0.0.1:4187/live2d/models/Hiyori/Hiyori.model3.json",
+        "parameterCount": 70,
+        "phases": [
+          "idle",
+          "loading",
+          "listening",
+          "thinking",
+          "writing",
+          "speaking",
+          "resume",
+          "interrupted"
+        ],
+        "phase": "idle",
+        "scene": "moon",
+        "pointer": {
+          "x": 0.058,
+          "y": 0.098,
+          "active": false
+        },
+        "drag": {
+          "active": false,
+          "x": 0,
+          "y": 0
+        },
+        "mouth": {
+          "open": 0,
+          "form": 0,
+          "a": 0,
+          "i": 0,
+          "u": 0,
+          "e": 0,
+          "o": 0,
+          "energy": 0,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        },
+        "angles": {
+          "x": 1.6,
+          "y": -1.06,
+          "z": 0.29
+        },
+        "params": {
+          "ParamMouthOpenY": 0,
+          "ParamMouthForm": 0.049,
+          "ParamEyeLOpen": 0.989,
+          "ParamEyeROpen": 1,
+          "ParamEyeLSmile": 0.14,
+          "ParamEyeRSmile": 0.14,
+          "ParamBrowLY": 0,
+          "ParamBrowRY": 0,
+          "ParamBrowLForm": 0,
+          "ParamBrowRForm": 0,
+          "ParamCheek": 0.1,
+          "ParamEyeBallX": -0.9695,
+          "ParamEyeBallY": 0.9801,
+          "ParamAngleX": -5.4472,
+          "ParamAngleY": 28.9364,
+          "ParamAngleZ": 23.5127,
+          "ParamBodyAngleX": -3.4232,
+          "ParamBodyAngleY": 9.7026,
+          "ParamBodyAngleZ": 1.8952
+        },
+        "error": null
+      }
+    },
+    "memory": {
+      "jsHeapUsed": 25371270,
+      "jsHeapTotal": 34556134,
+      "deviceMemory": 32,
+      "measured": {
+        "bytes": 56195673,
+        "breakdown": [
+          {
+            "bytes": 23426742,
+            "urls": "http://127.0.0.1:4187/avatar/"
+          },
+          {
+            "bytes": 31925316,
+            "urls": "http://127.0.0.1:4187/avatar/"
+          },
+          {
+            "bytes": 159592,
+            "urls": ""
+          },
+          {
+            "bytes": 684023,
+            "urls": ""
+          }
+        ]
+      }
+    }
+  },
+  "staticHome": {
+    "elapsedMs": 3240,
+    "cdpEncodedBytes": 196465,
+    "cdpRequests": 20,
+    "topTransfers": [
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/session.js",
+        "bytes": 32192
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/audio.js",
+        "bytes": 25751
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/app.js",
+        "bytes": 20158
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/room.css",
+        "bytes": 19682
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/studio.js",
+        "bytes": 15080
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/chat.js",
+        "bytes": 14810
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/openai.js",
+        "bytes": 13892
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/",
+        "bytes": 12310
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/speech.js",
+        "bytes": 11827
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/history.js",
+        "bytes": 6161
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/tutor.js",
+        "bytes": 4494
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/visual.js",
+        "bytes": 4422
+      }
+    ],
+    "measured": {
+      "isolated": true,
+      "timeOrigin": 1798640839715,
+      "now": 2498,
+      "domContentLoaded": 293,
+      "load": 295,
+      "resourceEntries": 20,
+      "resourceTransfer": 0,
+      "modelsLoaded": [],
+      "stage": null
+    },
+    "memory": {
+      "jsHeapUsed": 1990501,
+      "jsHeapTotal": 4154213,
+      "deviceMemory": 32,
+      "measured": {
+        "bytes": 2767056,
+        "breakdown": [
+          {
+            "bytes": 1280508,
+            "urls": ""
+          },
+          {
+            "bytes": 114248,
+            "urls": ""
+          },
+          {
+            "bytes": 372300,
+            "urls": "http://127.0.0.1:4199/shengjian-live2d/"
+          },
+          {
+            "bytes": 1000000,
+            "urls": "http://127.0.0.1:4199/shengjian-live2d/"
+          }
+        ]
+      }
+    }
+  },
+  "staticAvatar": {
+    "elapsedMs": 3235,
+    "cdpEncodedBytes": 6116338,
+    "cdpRequests": 39,
+    "topTransfers": [
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.2048/texture_01.png",
+        "bytes": 2504606
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.2048/texture_00.png",
+        "bytes": 1814502
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/vendor/pixi.min.js",
+        "bytes": 456328
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.moc3",
+        "bytes": 443852
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/vendor/live2dcubismcore.min.js",
+        "bytes": 206687
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/vendor/cubism4.min.js",
+        "bytes": 150174
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/vendor/live2d.min.js",
+        "bytes": 129250
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/avatar-stage.js",
+        "bytes": 38398
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/avatar.js",
+        "bytes": 34832
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/session.js",
+        "bytes": 32192
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/avatar.css",
+        "bytes": 29675
+      },
+      {
+        "url": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.physics3.json",
+        "bytes": 26355
+      }
+    ],
+    "measured": {
+      "isolated": true,
+      "timeOrigin": 1798640858356,
+      "now": 2665,
+      "domContentLoaded": 227,
+      "load": 231,
+      "resourceEntries": 39,
+      "resourceTransfer": 0,
+      "modelsLoaded": [
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.model3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.moc3",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.2048/texture_00.png",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.2048/texture_01.png",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m01.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m02.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m03.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m05.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m06.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m07.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m08.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m09.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/motions/Hiyori_m10.motion3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.pose3.json",
+        "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.physics3.json"
+      ],
+      "stage": {
+        "engine": "Live2D Cubism 4 · pixi-live2d-display（本地浏览器渲染）",
+        "isCubism": true,
+        "fallback": false,
+        "loaded": true,
+        "modelId": "hiyori",
+        "modelLabel": "日和 · Hiyori（半身）",
+        "modelUrl": "http://127.0.0.1:4199/shengjian-live2d/live2d/models/Hiyori/Hiyori.model3.json",
+        "parameterCount": 70,
+        "phases": [
+          "idle",
+          "loading",
+          "listening",
+          "thinking",
+          "writing",
+          "speaking",
+          "resume",
+          "interrupted"
+        ],
+        "phase": "idle",
+        "scene": "moon",
+        "pointer": {
+          "x": 0.083,
+          "y": 0.099,
+          "active": false
+        },
+        "drag": {
+          "active": false,
+          "x": 0,
+          "y": 0
+        },
+        "mouth": {
+          "open": 0,
+          "form": 0,
+          "a": 0,
+          "i": 0,
+          "u": 0,
+          "e": 0,
+          "o": 0,
+          "energy": 0,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        },
+        "angles": {
+          "x": 2.2,
+          "y": -1.09,
+          "z": 0.43
+        },
+        "params": {
+          "ParamMouthOpenY": 0,
+          "ParamMouthForm": 0.049,
+          "ParamEyeLOpen": 1,
+          "ParamEyeROpen": 1,
+          "ParamEyeLSmile": 0.14,
+          "ParamEyeRSmile": 0.14,
+          "ParamBrowLY": 0,
+          "ParamBrowRY": 0,
+          "ParamBrowLForm": 0,
+          "ParamBrowRForm": 0,
+          "ParamCheek": 0.1,
+          "ParamEyeBallX": -0.5975,
+          "ParamEyeBallY": 0.9346,
+          "ParamAngleX": -6.0875,
+          "ParamAngleY": 22.0516,
+          "ParamAngleZ": 29.7508,
+          "ParamBodyAngleX": -1.8111,
+          "ParamBodyAngleY": 3.8971,
+          "ParamBodyAngleZ": 0.107
+        },
+        "error": null
+      }
+    },
+    "memory": {
+      "jsHeapUsed": 24664734,
+      "jsHeapTotal": 33487658,
+      "deviceMemory": 32,
+      "measured": {
+        "bytes": 56163862,
+        "breakdown": [
+          {
+            "bytes": 147168,
+            "urls": ""
+          },
+          {
+            "bytes": 20775480,
+            "urls": "http://127.0.0.1:4199/shengjian-live2d/avatar/"
+          },
+          {
+            "bytes": 3315898,
+            "urls": ""
+          },
+          {
+            "bytes": 31925316,
+            "urls": "http://127.0.0.1:4199/shengjian-live2d/avatar/"
+          }
+        ]
+      }
+    },
+    "speech": {
+      "sendToSpeakingMs": 2372,
+      "mouth": {
+        "open": 0.1336,
+        "form": -0.0694,
+        "a": 0.0588,
+        "i": 0.0203,
+        "u": 0.1119,
+        "e": 0.0211,
+        "o": 0.0742,
+        "energy": 0.0999,
+        "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+      },
+      "phase": "speaking",
+      "cdpBytesSinceBeforeSpeech": 394,
+      "resourceTransferDelta": 0,
+      "memory": {
+        "jsHeapUsed": 26779831,
+        "jsHeapTotal": 40677143,
+        "deviceMemory": 32,
+        "measured": {
+          "bytes": 57011413,
+          "breakdown": [
+            {
+              "bytes": 4000692,
+              "urls": ""
+            },
+            {
+              "bytes": 154872,
+              "urls": ""
+            },
+            {
+              "bytes": 31925316,
+              "urls": "http://127.0.0.1:4199/shengjian-live2d/avatar/"
+            },
+            {
+              "bytes": 20930533,
+              "urls": "http://127.0.0.1:4199/shengjian-live2d/avatar/"
+            }
+          ]
+        }
+      }
+    },
+    "afterSpeech": {
+      "jsHeapUsed": 25776690,
+      "jsHeapTotal": 41156134,
+      "deviceMemory": 32,
+      "measured": {
+        "bytes": 57039812,
+        "breakdown": [
+          {
+            "bytes": 3782644,
+            "urls": ""
+          },
+          {
+            "bytes": 154872,
+            "urls": ""
+          },
+          {
+            "bytes": 31925316,
+            "urls": "http://127.0.0.1:4199/shengjian-live2d/avatar/"
+          },
+          {
+            "bytes": 21176980,
+            "urls": "http://127.0.0.1:4199/shengjian-live2d/avatar/"
+          }
+        ]
+      }
+    }
+  }
+}

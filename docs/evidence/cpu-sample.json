@@ -1,0 +1,50 @@
+{
+  "idle": {
+    "totalCpuPercent": 35.2,
+    "maxCpuPercent": 20.6,
+    "totalRssKb": 880464
+  },
+  "samples": [
+    {
+      "totalCpuPercent": 370.8,
+      "maxCpuPercent": 334.9,
+      "totalRssKb": 1886576
+    },
+    {
+      "totalCpuPercent": 485.1,
+      "maxCpuPercent": 451,
+      "totalRssKb": 1767712
+    },
+    {
+      "totalCpuPercent": 418.3,
+      "maxCpuPercent": 387.3,
+      "totalRssKb": 1767888
+    },
+    {
+      "totalCpuPercent": 128.2,
+      "maxCpuPercent": 104.2,
+      "totalRssKb": 1547696
+    },
+    {
+      "totalCpuPercent": 71.9,
+      "maxCpuPercent": 48.6,
+      "totalRssKb": 1285488
+    },
+    {
+      "totalCpuPercent": 49.7,
+      "maxCpuPercent": 26.6,
+      "totalRssKb": 1286000
+    },
+    {
+      "totalCpuPercent": 154.7,
+      "maxCpuPercent": 134.6,
+      "totalRssKb": 1279184
+    },
+    {
+      "totalCpuPercent": 84.9,
+      "maxCpuPercent": 64.5,
+      "totalRssKb": 1270896
+    }
+  ],
+  "note": "ps %cpu instantaneous normalized percentages; not core-seconds"
+}
