@@ -43,6 +43,22 @@ CDP 的页面 Session 不会把独立 Service Worker 安装请求计入，因此
 351 KB 壳；首次语音再加对应 WASM/模型。GitHub Pages 会对文本做 HTTP 压缩，文件名/延迟也会随网络变化；
 未在本文中用本地 HTTP 数字冒充公网实测。
 
+### GitHub Pages 公网实测（真实 Chrome）
+
+2026-12-30 在 `https://hycjack.github.io/shengjian-live2d/` 测得；另开禁用 SW 的 Context 捕获首次
+网络资源，避免把浏览器缓存重载算成下载。数值来自 `PerformanceNavigationTiming` 与
+`PerformanceResourceTiming.transferSize`（含 Pages 压缩后的响应体与头部，受 CDN 与本机网络影响）：
+
+| 公网页面 | 首次网络传输 | 请求数 | DOMContentLoaded / load |
+| --- | ---: | ---: | --- |
+| 文字首页 | 71,395 bytes | 19 | 2.31 s / 2.31 s |
+| 数字人页（含 Hiyori、vendor、UI） | 4,880,133 bytes | 39 | 2.70 s / 2.70 s |
+
+SW 启用并已缓存后的重载，本机测试 Context 中首页约 0.14 s、数字人约 0.89 s；页面
+`measureUserAgentSpecificMemory()` 分别为 2.80 MB 与 56.45 MB。公网页面无 console/page error、
+无第三方请求；390×844 与 844×390 无横向溢出；断网重载后两个页面仍可进入，数字人 Hiyori 保持
+真 Cubism 加载。`docs/evidence/pages-live.result.json` 保存原始结果。
+
 ## 内存 / CPU / 启动
 
 - 静态主页 `measureUserAgentSpecificMemory`：约 2.77 MB；Hiyori 加载后约 56.16 MB；

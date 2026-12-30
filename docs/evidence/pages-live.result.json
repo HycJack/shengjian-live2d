@@ -1,0 +1,261 @@
+{
+  "base": "https://hycjack.github.io/shengjian-live2d/",
+  "checkedAt": "2026-12-30T14:59:38.577Z",
+  "pages": {
+    "homeNetwork": {
+      "transferBytes": 71395,
+      "resources": 19,
+      "durationMs": 2313,
+      "domContentLoadedMs": 2312,
+      "loadMs": 2313
+    },
+    "avatarNetwork": {
+      "transferBytes": 4880133,
+      "resources": 39,
+      "durationMs": 2702,
+      "domContentLoadedMs": 2701,
+      "loadMs": 2702
+    },
+    "home": {
+      "url": "https://hycjack.github.io/shengjian-live2d/",
+      "title": "声间 · 本地语音对话",
+      "isolated": true,
+      "controller": true,
+      "backend": "openai",
+      "backendOptions": [
+        "ollama",
+        "openai"
+      ],
+      "avatarLink": "/shengjian-live2d/avatar/",
+      "openaiPanel": true,
+      "metrics": {
+        "transferBytes": 0,
+        "resources": 20,
+        "durationMs": 144,
+        "domContentLoadedMs": 142,
+        "loadMs": 144,
+        "memoryBytes": 2800672,
+        "memoryScope": "performance.measureUserAgentSpecificMemory",
+        "transferGroups": {
+          "room.css": 0,
+          "app.js": 0,
+          "mark.svg": 0,
+          "visual.js": 0,
+          "studio.js": 0,
+          "session.js": 0,
+          "history.js": 0,
+          "openai-ui.js": 0,
+          "sw-client.js": 0,
+          "audio.js": 0,
+          "assets.js": 0,
+          "voices.js": 0,
+          "build-env.js": 0,
+          "chat.js": 0,
+          "language.js": 0,
+          "tutor.js": 0,
+          "dialogue.js": 0,
+          "speech.js": 0,
+          "openai.js": 0
+        }
+      }
+    },
+    "avatar": {
+      "url": "https://hycjack.github.io/shengjian-live2d/avatar/",
+      "title": "声间 · Live2D 英语口语数字人",
+      "isolated": true,
+      "controller": true,
+      "backend": "openai",
+      "backendOptions": [
+        "ollama",
+        "openai"
+      ],
+      "ttsOptions": [
+        "neu"
+      ],
+      "asrOptions": [
+        "small"
+      ],
+      "models": [
+        "hiyori",
+        "kei"
+      ],
+      "stage": {
+        "engine": "Live2D Cubism 4 · pixi-live2d-display（本地浏览器渲染）",
+        "isCubism": true,
+        "fallback": false,
+        "loaded": true,
+        "modelId": "hiyori",
+        "modelLabel": "日和 · Hiyori（半身）",
+        "modelUrl": "https://hycjack.github.io/shengjian-live2d/live2d/models/Hiyori/Hiyori.model3.json",
+        "parameterCount": 70,
+        "phases": [
+          "idle",
+          "loading",
+          "listening",
+          "thinking",
+          "writing",
+          "speaking",
+          "resume",
+          "interrupted"
+        ],
+        "phase": "idle",
+        "scene": "moon",
+        "pointer": {
+          "x": -0.12,
+          "y": -0.088,
+          "active": false
+        },
+        "drag": {
+          "active": false,
+          "x": 0,
+          "y": 0
+        },
+        "mouth": {
+          "open": 0,
+          "form": 0,
+          "a": 0,
+          "i": 0,
+          "u": 0,
+          "e": 0,
+          "o": 0,
+          "energy": 0,
+          "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
+        },
+        "angles": {
+          "x": -1.32,
+          "y": 0.95,
+          "z": -0.63
+        },
+        "params": {
+          "ParamMouthOpenY": 0,
+          "ParamMouthForm": 0.049,
+          "ParamEyeLOpen": 0.9973,
+          "ParamEyeROpen": 1,
+          "ParamEyeLSmile": 0.14,
+          "ParamEyeRSmile": 0.14,
+          "ParamBrowLY": 0,
+          "ParamBrowRY": 0,
+          "ParamBrowLForm": 0,
+          "ParamBrowRForm": 0,
+          "ParamCheek": 0.1,
+          "ParamEyeBallX": -1.033,
+          "ParamEyeBallY": 1.0179,
+          "ParamAngleX": -9.3118,
+          "ParamAngleY": 26.9595,
+          "ParamAngleZ": 29.3713,
+          "ParamBodyAngleX": -4.5728,
+          "ParamBodyAngleY": 0.694,
+          "ParamBodyAngleZ": 5.6462
+        },
+        "error": null
+      },
+      "metrics": {
+        "transferBytes": 0,
+        "resources": 39,
+        "durationMs": 894,
+        "domContentLoadedMs": 892,
+        "loadMs": 894,
+        "memoryBytes": 56445270,
+        "memoryScope": "performance.measureUserAgentSpecificMemory",
+        "transferGroups": {
+          "avatar.css": 0,
+          "live2d": 0,
+          "avatar.js": 0,
+          "mark.svg": 0,
+          "visual.js": 0,
+          "avatar-stage.js": 0,
+          "live2d-stage.js": 0,
+          "session.js": 0,
+          "voices.js": 0,
+          "history.js": 0,
+          "language.js": 0,
+          "build-env.js": 0,
+          "openai-ui.js": 0,
+          "sw-client.js": 0,
+          "audio.js": 0,
+          "chat.js": 0,
+          "tutor.js": 0,
+          "dialogue.js": 0,
+          "speech.js": 0,
+          "openai.js": 0
+        }
+      }
+    },
+    "kei": {
+      "isCubism": true,
+      "fallback": false,
+      "modelId": "kei",
+      "modelUrl": "https://hycjack.github.io/shengjian-live2d/live2d/models/kei_vowels_pro/kei_vowels_pro.speech.model3.json",
+      "parameterCount": 31,
+      "vowelParameters": {
+        "ParamMouthOpenY": 0,
+        "ParamA": 0,
+        "ParamI": 0,
+        "ParamU": 0,
+        "ParamE": 0,
+        "ParamO": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0.14,
+        "ParamEyeRSmile": 0.14,
+        "ParamEyeBallX": -0.7703,
+        "ParamEyeBallY": 0.5863,
+        "ParamAngleX": -19.4704,
+        "ParamAngleY": 20.3672,
+        "ParamAngleZ": 17.4421
+      }
+    },
+    "portrait": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "canvas": {
+        "x": 11,
+        "y": 59,
+        "width": 370,
+        "height": 506,
+        "top": 59,
+        "right": 381,
+        "bottom": 565,
+        "left": 11
+      }
+    },
+    "landscape": {
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "canvas": {
+        "x": 11,
+        "y": 47,
+        "width": 379,
+        "height": 334,
+        "top": 47,
+        "right": 390,
+        "bottom": 381,
+        "left": 11
+      }
+    }
+  },
+  "errors": [],
+  "thirdPartyRequests": [],
+  "offline": {
+    "home": {
+      "url": "https://hycjack.github.io/shengjian-live2d/",
+      "title": "声间 · 本地语音对话",
+      "isolated": true,
+      "ready": true
+    },
+    "avatar": {
+      "url": "https://hycjack.github.io/shengjian-live2d/avatar/",
+      "isolated": true,
+      "loaded": true,
+      "isCubism": true,
+      "modelId": "hiyori"
+    }
+  },
+  "ok": true
+}
