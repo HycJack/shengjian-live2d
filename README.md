@@ -11,6 +11,22 @@
 浏览器内 NeuTTS Mini 1 WASM。文字生成支持用户自配的 OpenAI 兼容接口，也保留可选的本机 Ollama 直连。
 **静态版没有 Breeze TTS 2、本机 Whisper 强识别、DSH 或用户音色克隆数据。**
 
+## 页面预览
+
+<p align="center">
+  <img src="docs/screenshots/pages-avatar-desktop.png" alt="声间 Live2D 数字人桌面端" width="72%" />
+  <img src="docs/screenshots/pages-avatar-mobile-portrait.png" alt="声间 Live2D 数字人手机竖屏" width="24%" />
+</p>
+<p align="center"><sub>Live2D 数字人页：桌面端与手机竖屏（真实 GitHub Pages 页面）</sub></p>
+
+<p align="center">
+  <img src="docs/screenshots/pages-home-desktop.png" alt="声间文字与语音对话首页" width="68%" />
+  <img src="docs/screenshots/pages-avatar-mobile-landscape.png" alt="声间 Live2D 数字人手机横屏" width="30%" />
+</p>
+<p align="center"><sub>文字 / 语音对话首页与 Live2D 手机横屏</sub></p>
+
+更多截图与验收记录见 [docs/QA.md](docs/QA.md) 和 [docs/screenshots/](docs/screenshots/)。
+
 ## 如何使用
 
 1. 打开任一页面。静态站默认提供商为 **OpenAI 兼容**（也可选择 Ollama 直连）；配置前不会发出对话请求。
@@ -128,3 +144,27 @@ node scripts/build-static.mjs
 顶层 MIT 仅覆盖原创代码，第三方许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和
 [licenses/](licenses/)。Live2D 模型/运行时、NeuTTS 权重与音色均有各自许可提醒，详见
 [licenses/GEMINILIVE2D_NOTICE.md](licenses/GEMINILIVE2D_NOTICE.md)。
+
+## 致谢与参考项目
+
+特别感谢 [kellyvv/GeminiLive2d](https://github.com/kellyvv/GeminiLive2d)。本项目从其 README 与
+前端实现中参考了 Cubism 4 脚本加载、Live2D 模型接入、音频包络/频谱口型、指针视线、拖拽复位与
+场景切换的思路，并按用户要求直接使用了其 `models/` 中的 Hiyori、`kei_vowels_pro` 及相关模型资源。
+本项目没有复制其 Gemini API、Google GenAI SDK、云端 TTS、密钥或上传逻辑；相关来源与许可边界见
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和
+[licenses/GEMINILIVE2D_NOTICE.md](licenses/GEMINILIVE2D_NOTICE.md)。
+
+也感谢以下开源项目与社区，没有它们就没有浏览器内的真实语音与数字人体验：
+
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)：中英双语 Zipformer 流式模型、
+  WASM 识别运行时与导出工具。
+- [Neuphonic NeuTTS](https://github.com/neuphonic/neutts)：NeuTTS Mini 1 模型、声音编码与 WASM
+  运行思路；模型与音色另有独立许可说明。
+- [ONNX Runtime](https://github.com/microsoft/onnxruntime)、
+  [pixi-live2d-display](https://github.com/guansss/pixi-live2d-display)、
+  [PixiJS](https://github.com/pixijs/pixijs) 与
+  [Live2D Cubism SDK](https://www.live2d.com/en/cubism-sdk/)：本项目依赖的推理、渲染与 Live2D
+  运行时。
+
+谢谢所有上游作者、模型拥有人、测试者与开源贡献者。若你是上游项目的作者并希望调整署名或链接，
+欢迎通过仓库 Issue 联系。
