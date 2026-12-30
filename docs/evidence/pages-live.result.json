@@ -1,20 +1,20 @@
 {
   "base": "https://hycjack.github.io/shengjian-live2d/",
-  "checkedAt": "2026-12-30T14:59:38.577Z",
+  "checkedAt": "2026-12-30T15:06:22.281Z",
   "pages": {
     "homeNetwork": {
-      "transferBytes": 71395,
+      "transferBytes": 71397,
       "resources": 19,
-      "durationMs": 2313,
-      "domContentLoadedMs": 2312,
-      "loadMs": 2313
+      "durationMs": 2705,
+      "domContentLoadedMs": 2704,
+      "loadMs": 2705
     },
     "avatarNetwork": {
-      "transferBytes": 4880133,
+      "transferBytes": 4880144,
       "resources": 39,
-      "durationMs": 2702,
-      "domContentLoadedMs": 2701,
-      "loadMs": 2702
+      "durationMs": 4477,
+      "domContentLoadedMs": 4476,
+      "loadMs": 4477
     },
     "home": {
       "url": "https://hycjack.github.io/shengjian-live2d/",
@@ -31,10 +31,10 @@
       "metrics": {
         "transferBytes": 0,
         "resources": 20,
-        "durationMs": 144,
-        "domContentLoadedMs": 142,
-        "loadMs": 144,
-        "memoryBytes": 2800672,
+        "durationMs": 119,
+        "domContentLoadedMs": 118,
+        "loadMs": 119,
+        "memoryBytes": 2800576,
         "memoryScope": "performance.measureUserAgentSpecificMemory",
         "transferGroups": {
           "room.css": 0,
@@ -101,8 +101,8 @@
         "phase": "idle",
         "scene": "moon",
         "pointer": {
-          "x": -0.12,
-          "y": -0.088,
+          "x": 0.152,
+          "y": 0.052,
           "active": false
         },
         "drag": {
@@ -122,40 +122,40 @@
           "source": "实际 TTS 输出的 AnalyserNode 音量包络 + 频谱启发式（非音素对齐）"
         },
         "angles": {
-          "x": -1.32,
-          "y": 0.95,
-          "z": -0.63
+          "x": 2.61,
+          "y": -0.55,
+          "z": 0.81
         },
         "params": {
           "ParamMouthOpenY": 0,
           "ParamMouthForm": 0.049,
-          "ParamEyeLOpen": 0.9973,
-          "ParamEyeROpen": 1,
-          "ParamEyeLSmile": 0.14,
-          "ParamEyeRSmile": 0.14,
-          "ParamBrowLY": 0,
-          "ParamBrowRY": 0,
+          "ParamEyeLOpen": 0,
+          "ParamEyeROpen": 0,
+          "ParamEyeLSmile": 1.14,
+          "ParamEyeRSmile": 1.14,
+          "ParamBrowLY": -0.14,
+          "ParamBrowRY": -0.14,
           "ParamBrowLForm": 0,
           "ParamBrowRForm": 0,
           "ParamCheek": 0.1,
-          "ParamEyeBallX": -1.033,
-          "ParamEyeBallY": 1.0179,
-          "ParamAngleX": -9.3118,
-          "ParamAngleY": 26.9595,
-          "ParamAngleZ": 29.3713,
-          "ParamBodyAngleX": -4.5728,
-          "ParamBodyAngleY": 0.694,
-          "ParamBodyAngleZ": 5.6462
+          "ParamEyeBallX": -0.4409,
+          "ParamEyeBallY": 0.8578,
+          "ParamAngleX": -5.3134,
+          "ParamAngleY": 29.4513,
+          "ParamAngleZ": 8.9444,
+          "ParamBodyAngleX": -3.1373,
+          "ParamBodyAngleY": 0,
+          "ParamBodyAngleZ": 2.2034
         },
         "error": null
       },
       "metrics": {
         "transferBytes": 0,
         "resources": 39,
-        "durationMs": 894,
-        "domContentLoadedMs": 892,
-        "loadMs": 894,
-        "memoryBytes": 56445270,
+        "durationMs": 4504,
+        "domContentLoadedMs": 4503,
+        "loadMs": 4504,
+        "memoryBytes": 56428626,
         "memoryScope": "performance.measureUserAgentSpecificMemory",
         "transferGroups": {
           "avatar.css": 0,
@@ -198,11 +198,11 @@
         "ParamEyeROpen": 1,
         "ParamEyeLSmile": 0.14,
         "ParamEyeRSmile": 0.14,
-        "ParamEyeBallX": -0.7703,
-        "ParamEyeBallY": 0.5863,
-        "ParamAngleX": -19.4704,
-        "ParamAngleY": 20.3672,
-        "ParamAngleZ": 17.4421
+        "ParamEyeBallX": -0.858,
+        "ParamEyeBallY": 0.6067,
+        "ParamAngleX": -22.742,
+        "ParamAngleY": 21.4233,
+        "ParamAngleZ": 16.4225
       }
     },
     "portrait": {

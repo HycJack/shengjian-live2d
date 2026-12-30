@@ -44,8 +44,8 @@
 - 公开静态站使用用户指定的 GeminiLive2d Hiyori/Kei 与浏览器内 WASM 模型；没有复制云端 Gemini/Edge TTS。
 - 真实 GitHub Pages 部署后复验（`scripts` 之外的本地 QA 脚本 `qa/pages-live.test.mjs`，原始记录
   `docs/evidence/pages-live.result.json`）：两个 HTTPS URL 均 200；Chrome 实测 Hiyori 70 参数、
-  Kei 31 参数，`isCubism=true`、`fallback=false`；首屏网络传输为首页 71.4 KB / 2.31 s、
-  数字人 4.88 MB / 2.70 s（禁用 SW 的独立 Context，避免把缓存重载当首次下载）；无 console/page
+  Kei 31 参数，`isCubism=true`、`fallback=false`；首屏网络传输为首页 71.4 KB / 2.31–2.71 s、
+  数字人 4.88 MB / 2.70–4.48 s（两次真实 Chrome 公网实测，禁用 SW 的独立 Context，避免把缓存重载当首次下载）；无 console/page
   error、无第三方请求；390×844、844×390 无横向溢出；SW 生效后 `crossOriginIsolated=true`，
   断网重载首页与数字人页均成功。截图见 `docs/screenshots/pages-*.png`。
 - GitHub Pages 上没有用户真实 OpenAI 兼容 Key/端点，因此未从公网页面发送真实对外对话；

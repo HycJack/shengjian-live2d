@@ -80,7 +80,7 @@ location /v1/ {
 | 完整工作版 `web/{models,lib,live2d}` | 417.6 MB 模型 + 35.2 MB WASM/JS + 35.9 MB Live2D ≈ 488.7 MB |
 | 静态发布运行文件（含许可） | 185.1 MB（模型 139.1 MB、运行时 35.2 MB、Live2D 9.9 MB、许可 0.5 MB） |
 | 静态 SW 首屏壳（代码 + 两页 UI） | 351 KB |
-| **GitHub Pages 首屏（Chrome 实际传输，含压缩/头部）** | **文字首页 71.4 KB；数字人 4.88 MB；耗时 2.31 s / 2.70 s** |
+| **GitHub Pages 首屏（Chrome 实际传输，含压缩/头部）** | **文字首页 71.4 KB；数字人 4.88 MB；两次实测 2.31–2.71 s / 2.70–4.48 s** |
 | 本机实测首屏（Chrome，未压缩 HTTP） | 主页页面请求约 0.20 MB；数字人页 Hiyori + 运行时约 6.1 MB；首次安装 SW 再缓存约 0.35 MB |
 | 首次 ASR | 约 75.2 MB（small 权重 60.1 MB + sherpa WASM 14.9 MB + JS） |
 | 首次 NeuTTS | 约 99.2 MB（backbone/decoder/5 个音色 79.0 MB + speaker WASM 20.2 MB） |

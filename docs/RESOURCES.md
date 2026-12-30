@@ -51,11 +51,11 @@ CDP 的页面 Session 不会把独立 Service Worker 安装请求计入，因此
 
 | 公网页面 | 首次网络传输 | 请求数 | DOMContentLoaded / load |
 | --- | ---: | ---: | --- |
-| 文字首页 | 71,395 bytes | 19 | 2.31 s / 2.31 s |
-| 数字人页（含 Hiyori、vendor、UI） | 4,880,133 bytes | 39 | 2.70 s / 2.70 s |
+| 文字首页 | 71,397 bytes（两次 71,395–71,397） | 19 | 2.71 s / 2.71 s（两次 2.31–2.71 s） |
+| 数字人页（含 Hiyori、vendor、UI） | 4,880,144 bytes（两次差 11 bytes） | 39 | 4.48 s / 4.48 s（两次 2.70–4.48 s） |
 
 SW 启用并已缓存后的重载，本机测试 Context 中首页约 0.14 s、数字人约 0.89 s；页面
-`measureUserAgentSpecificMemory()` 分别为 2.80 MB 与 56.45 MB。公网页面无 console/page error、
+`measureUserAgentSpecificMemory()` 分别为 2.80 MB 与 56.43 MB。公网页面无 console/page error、
 无第三方请求；390×844 与 844×390 无横向溢出；断网重载后两个页面仍可进入，数字人 Hiyori 保持
 真 Cubism 加载。`docs/evidence/pages-live.result.json` 保存原始结果。
 
